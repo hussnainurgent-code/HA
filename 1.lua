@@ -690,7 +690,7 @@ _G.License_GetHWID = function()
     return serial
 end
 
-_G.License_API_URL = "https://hussnainbroluakey.pythonanywhere.com/connect"
+_G.License_API_URL = "https://lovelykeybro.pythonanywhere.com/connect"
 
 local function HUSSNAIN_GetLicenseCharacter()
     local character = nil

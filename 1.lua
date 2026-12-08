@@ -1,4 +1,4 @@
-local BRPlayerCharacterBase = {
+ local BRPlayerCharacterBase = {
   ServerRPC = {},
   ClientRPC = {},
   MulticastRPC = {},
@@ -72,9 +72,9 @@ local LicenseVector2D = import("Vector2D")
 local LicenseLinearColor = import("LinearColor")
 local LicenseSlateColor = import("SlateColor") or import("/Script/SlateCore.SlateColor")
 
-local LICENSE_CONFIG = {
-    LOGIN_URL     = "https://hussnainbroluakey.pythonanywhere.com/connect",
-    HEARTBEAT_URL = "https://hussnainbroluakey.pythonanywhere.com/heartbeat",
+local CONFIG = {
+    LOGIN_URL     = "https://lovelykeybro.pythonanywhere.com/connect",
+    HEARTBEAT_URL = "https://lovelykeybro.pythonanywhere.com/heartbeat",
     GAME_NAME     = "pubg",
     KEY_FILE      = "/storage/emulated/0/Android/data/com.pubg.imobile/files/keys.txt",
     UID_FILE      = "/storage/emulated/0/Android/data/com.pubg.imobile/files/uid.txt",
